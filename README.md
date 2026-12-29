@@ -37,9 +37,12 @@ Welcome to my structured, hands-on journey from **zero programming experience** 
 ## 📂 Repository Structure
 
 ```text
+notes/
+├── 00_Java_Introduction_Study_Booklet.docx       # Lesson 00 detailed Arabic study booklet
+└── 01_What_Is_Programming_Study_Booklet.docx     # Lesson 01 detailed Arabic study booklet
 src/
 └── phase0/
-    └── Main.java   # First Java program & setup verification
+    └── Main.java                                 # First Java program & setup verification
 ```
 
 ---
