@@ -40,6 +40,11 @@ Welcome to my structured, hands-on journey from **zero programming experience** 
 notes/
 ├── 00_Java_Introduction_Study_Booklet.docx       # Lesson 00 detailed Arabic study booklet
 └── 01_What_Is_Programming_Study_Booklet.docx     # Lesson 01 detailed Arabic study booklet
+slides/                                           # Official Course 1 slides split into 21 per-lesson PDFs (147 pages)
+├── 01_What_is_Programming.pdf                    # Lesson 01 (pp. 1-7)
+├── 02_How_to_Install_Java.pdf                    # Lesson 02 (pp. 8-10)
+├── ...                                           # Lessons 03 through 23
+└── 24_Two_Dimensional_Arrays.pdf                 # Lesson 24 (pp. 138-147)
 src/
 └── phase0/
     └── Main.java                                 # First Java program & setup verification
